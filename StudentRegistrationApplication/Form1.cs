@@ -30,10 +30,10 @@ namespace StudentRegistrationApplication
 
         private void cmbmonth_SelectedIndexChanged(object sender, EventArgs e)
         {
-            cmbday.Items.Add("-Day-");
-            cmbmonth.Items.Add("-Month-");
-            cmbyear.Items.Add("-Year-");
-            cmbProgram.Items.Add("-Program-");
+            dayline.Items.Add("-Day-");
+            monthline.Items.Add("-Month-");
+            yearline.Items.Add("-Year-");
+            programline.Items.Add("-Program-");
 
             ArrayList programsList = new ArrayList();
             programsList.Add("Bachelor of Computer Engineering");
@@ -44,76 +44,70 @@ namespace StudentRegistrationApplication
 
             ArrayList monthList = new ArrayList();
             monthList.AddRange(new string[] {
-            "January" ,
-            "Febuary" ,
-            "March" ,
-            "April" ,
-            "May" ,
-            "June" ,
-            "July" ,
-            "August" ,
-            "September" ,
-            "October" ,
-            "November" ,
-            "December" , });
-            
+            "January" ,"Febuary" ,
+            "March" ,"April" ,
+            "May" ,"June" ,
+            "July" ,"August" ,
+            "September" ,"October" ,
+            "November" ,"December" , });
+
 
 
 
             for (int day = 1; day <= 31; day++)
             {
-                cmbday.Items.Add(day);
+                dayline.Items.Add(day);
             }
 
 
-            foreach (string m in monthList) 
+            foreach (string m in monthList)
             {
-                cmbmonth.Items.Add(m);
+                monthline.Items.Add(m);
 
             }
 
             int currentYear = DateTime.Now.Year;
             for (int year = 1900; year <= currentYear; year++)
             {
-                cmbyear.Items.Add(year);
+                yearline.Items.Add(year);
             }
 
             foreach (string p in programsList)
             {
-                cmbProgram.Items.Add(p);    
+                programline.Items.Add(p);
             }
 
-            cmbday.SelectedIndex = 0;
-            cmbmonth.SelectedIndex = 0;
-            cmbyear.SelectedIndex = 0;
-            cmbProgram.SelectedIndex = 0;
+            dayline.SelectedIndex = 0;
+            monthline.SelectedIndex = 0;
+            yearline.SelectedIndex = 0;
+            programline.SelectedIndex = 0;
         }
-     
 
-             private void Register_Click(object sender, EventArgs e)
+
+        private void Register_Click(object sender, EventArgs e)
         {
 
-            if (string.IsNullOrWhiteSpace(lnamebox.Text))
+            if (string.IsNullOrWhiteSpace(lnameline.Text))
             {
                 MessageBox.Show("Please enter the last name.",
                     "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                lnamebox.Focus();
+                lnameline.Focus();
                 return;
             }
 
-            if (string.IsNullOrWhiteSpace(fnamebox.Text))
+            if (string.IsNullOrWhiteSpace(fnameline.Text))
             {
                 MessageBox.Show("Please enter the first name.",
                     "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                fnamebox.Focus();
+                fnameline.Focus();
                 return;
             }
 
-            if (string.IsNullOrWhiteSpace(mnamebox.Text))
+            if (string.IsNullOrWhiteSpace(mnameline.Text))
             {
                 MessageBox.Show("Please enter the middle name.",
                     "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                mnamebox.Focus();
+                mnameline.Focus();
                 return;
             }
 
@@ -124,34 +118,34 @@ namespace StudentRegistrationApplication
                 return;
             }
 
-            if (cmbday.SelectedIndex == 0)
+            if (dayline.SelectedIndex == 0)
             {
                 MessageBox.Show("Please select a day.",
                     "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-            if (cmbmonth.SelectedIndex == 0)
+            if (monthline.SelectedIndex == 0)
             {
                 MessageBox.Show("Please select a month.",
                     "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            if (cmbyear.SelectedIndex == 0)
+            if (yearline.SelectedIndex == 0)
             {
                 MessageBox.Show("Please select a year.",
                     "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
-            if (cmbProgram.SelectedIndex ==0)
+            if (programline.SelectedIndex == 0)
             {
                 MessageBox.Show("Please enter a program.",
                     "Validation Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
 
-            string day = cmbday.SelectedItem.ToString();
-            string month = cmbmonth.SelectedItem.ToString();
-            string year = cmbyear.SelectedItem.ToString();
+            string day = dayline.SelectedItem.ToString();
+            string month = monthline.SelectedItem.ToString();
+            string year = yearline.SelectedItem.ToString();
 
             string gender = "";
             if (rbmale.Checked)
@@ -163,7 +157,7 @@ namespace StudentRegistrationApplication
                 gender = "Female";
             }
 
-            string fullName = fnamebox.Text + " " + mnamebox.Text + " " + lnamebox.Text;
+            string fullName = fnameline.Text + " " + mnameline.Text + " " + lnameline.Text;
 
 
             string dateOfBirth = day + "/" + month + "/" + year;
@@ -172,9 +166,55 @@ namespace StudentRegistrationApplication
             string message = "Student name: " + fullName + "\n"
                            + "Gender: " + gender + "\n"
                            + "Date of birth: " + dateOfBirth + "\n"
-                           + "Program: " + cmbProgram.SelectedItem.ToString();  
+                           + "Program: " + programline.SelectedItem.ToString();
 
             MessageBox.Show(message);
         }
+
+
+
+        private void browsebtn_Click(object sender, EventArgs e)
+        {
+            if (openFileDialog1.ShowDialog() == DialogResult.OK)
+            {
+                MessageBox.Show("File Chosen: " + openFileDialog1.FileName);
+
+                pictureBox1.ImageLocation = openFileDialog1.FileName;
+                pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+
+            }
+
+        }
+
+        public void ShowStudentInfo(string firstN, string lastN)
+        {
+            MessageBox.Show("Student: " + firstN + " " + lastN);
+        }
+
+        public void ShowStudentInfo(string firstN, string lastN, string program)
+        {
+            MessageBox.Show("Student: " + firstN + " " + lastN + "\nProgram: " + program);
+
+        }
+
+        public void ShowStudentInfo(string firstN, string lastN, string program, string date)
+        {
+            MessageBox.Show("Student: " + firstN + " " + lastN + "\nProgram: " + program + "\nBday: " + date);
+
+        }
+        private void btnRegisterClick(object sender, EventArgs e)
+        {
+
+            string fName = fnameline.Text;
+            string lName = lnameline.Text;
+            string prog = programline.Text;
+            string bDay = dayline.Text + "/" + monthline.Text + "/" + yearline.Text;
+
+
+            ShowStudentInfo(fName, lName);
+            ShowStudentInfo(fName, lName, prog);
+            ShowStudentInfo(fName, lName, prog, bDay);
+        }
+
     }
 }
