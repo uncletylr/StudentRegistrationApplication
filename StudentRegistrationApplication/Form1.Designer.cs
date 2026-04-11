@@ -1,4 +1,4 @@
-﻿namespace StudentRegistrationApplication
+namespace StudentRegistrationApplication
 {
     partial class Form1
     {
@@ -34,18 +34,24 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
-            this.fnamebox = new System.Windows.Forms.TextBox();
-            this.mnamebox = new System.Windows.Forms.TextBox();
-            this.lnamebox = new System.Windows.Forms.TextBox();
+            this.fnameline = new System.Windows.Forms.TextBox();
+            this.mnameline = new System.Windows.Forms.TextBox();
+            this.lnameline = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
             this.label7 = new System.Windows.Forms.Label();
-            this.cmbmonth = new System.Windows.Forms.ComboBox();
-            this.cmbday = new System.Windows.Forms.ComboBox();
-            this.cmbyear = new System.Windows.Forms.ComboBox();
+            this.monthline = new System.Windows.Forms.ComboBox();
+            this.dayline = new System.Windows.Forms.ComboBox();
+            this.yearline = new System.Windows.Forms.ComboBox();
             this.label8 = new System.Windows.Forms.Label();
             this.RegisterClick = new System.Windows.Forms.Button();
             this.rbmale = new System.Windows.Forms.RadioButton();
             this.rbfemale = new System.Windows.Forms.RadioButton();
+            this.programline = new System.Windows.Forms.ComboBox();
+            this.label9 = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.browsebtn = new System.Windows.Forms.Button();
+            this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // label1
@@ -103,30 +109,30 @@
             this.label5.TabIndex = 4;
             this.label5.Text = "DATE OF BIRTH:";
             // 
-            // fnamebox
+            // fnameline
             // 
-            this.fnamebox.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.fnamebox.Location = new System.Drawing.Point(219, 170);
-            this.fnamebox.Name = "fnamebox";
-            this.fnamebox.Size = new System.Drawing.Size(319, 20);
-            this.fnamebox.TabIndex = 5;
+            this.fnameline.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.fnameline.Location = new System.Drawing.Point(219, 170);
+            this.fnameline.Name = "fnameline";
+            this.fnameline.Size = new System.Drawing.Size(319, 20);
+            this.fnameline.TabIndex = 5;
             // 
-            // mnamebox
+            // mnameline
             // 
-            this.mnamebox.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.mnamebox.Location = new System.Drawing.Point(219, 213);
-            this.mnamebox.Name = "mnamebox";
-            this.mnamebox.Size = new System.Drawing.Size(319, 20);
-            this.mnamebox.TabIndex = 6;
+            this.mnameline.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.mnameline.Location = new System.Drawing.Point(219, 213);
+            this.mnameline.Name = "mnameline";
+            this.mnameline.Size = new System.Drawing.Size(319, 20);
+            this.mnameline.TabIndex = 6;
             // 
-            // lnamebox
+            // lnameline
             // 
-            this.lnamebox.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lnamebox.Location = new System.Drawing.Point(219, 128);
-            this.lnamebox.Name = "lnamebox";
-            this.lnamebox.Size = new System.Drawing.Size(319, 20);
-            this.lnamebox.TabIndex = 7;
-            this.lnamebox.TextChanged += new System.EventHandler(this.textBox3_TextChanged);
+            this.lnameline.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.lnameline.Location = new System.Drawing.Point(219, 128);
+            this.lnameline.Name = "lnameline";
+            this.lnameline.Size = new System.Drawing.Size(319, 20);
+            this.lnameline.TabIndex = 7;
+            this.lnameline.TextChanged += new System.EventHandler(this.textBox3_TextChanged);
             // 
             // label6
             // 
@@ -150,32 +156,32 @@
             this.label7.TabIndex = 9;
             this.label7.Text = "FEMALE";
             // 
-            // cmbmonth
+            // monthline
             // 
-            this.cmbmonth.FormattingEnabled = true;
-            this.cmbmonth.Location = new System.Drawing.Point(219, 293);
-            this.cmbmonth.Name = "cmbmonth";
-            this.cmbmonth.Size = new System.Drawing.Size(67, 21);
-            this.cmbmonth.TabIndex = 12;
-            this.cmbmonth.Text = "MONTH";
+            this.monthline.FormattingEnabled = true;
+            this.monthline.Location = new System.Drawing.Point(219, 293);
+            this.monthline.Name = "monthline";
+            this.monthline.Size = new System.Drawing.Size(67, 21);
+            this.monthline.TabIndex = 12;
+            this.monthline.Text = "MONTH";
             // 
-            // cmbday
+            // dayline
             // 
-            this.cmbday.FormattingEnabled = true;
-            this.cmbday.Location = new System.Drawing.Point(304, 293);
-            this.cmbday.Name = "cmbday";
-            this.cmbday.Size = new System.Drawing.Size(67, 21);
-            this.cmbday.TabIndex = 13;
-            this.cmbday.Text = "DAY";
+            this.dayline.FormattingEnabled = true;
+            this.dayline.Location = new System.Drawing.Point(304, 293);
+            this.dayline.Name = "dayline";
+            this.dayline.Size = new System.Drawing.Size(67, 21);
+            this.dayline.TabIndex = 13;
+            this.dayline.Text = "DAY";
             // 
-            // cmbyear
+            // yearline
             // 
-            this.cmbyear.FormattingEnabled = true;
-            this.cmbyear.Location = new System.Drawing.Point(390, 293);
-            this.cmbyear.Name = "cmbyear";
-            this.cmbyear.Size = new System.Drawing.Size(66, 21);
-            this.cmbyear.TabIndex = 14;
-            this.cmbyear.Text = "YEAR";
+            this.yearline.FormattingEnabled = true;
+            this.yearline.Location = new System.Drawing.Point(390, 293);
+            this.yearline.Name = "yearline";
+            this.yearline.Size = new System.Drawing.Size(66, 21);
+            this.yearline.TabIndex = 14;
+            this.yearline.Text = "YEAR";
             // 
             // label8
             // 
@@ -194,7 +200,7 @@
             this.RegisterClick.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.RegisterClick.Font = new System.Drawing.Font("Arial Narrow", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.RegisterClick.ForeColor = System.Drawing.Color.White;
-            this.RegisterClick.Location = new System.Drawing.Point(280, 348);
+            this.RegisterClick.Location = new System.Drawing.Point(271, 382);
             this.RegisterClick.Name = "RegisterClick";
             this.RegisterClick.Size = new System.Drawing.Size(185, 43);
             this.RegisterClick.TabIndex = 16;
@@ -224,6 +230,49 @@
             this.rbfemale.TabStop = true;
             this.rbfemale.UseVisualStyleBackColor = false;
             // 
+            // programline
+            // 
+            this.programline.FormattingEnabled = true;
+            this.programline.Location = new System.Drawing.Point(219, 330);
+            this.programline.Name = "programline";
+            this.programline.Size = new System.Drawing.Size(319, 21);
+            this.programline.TabIndex = 19;
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.BackColor = System.Drawing.SystemColors.ControlLightLight;
+            this.label9.Font = new System.Drawing.Font("Arial", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label9.Location = new System.Drawing.Point(92, 329);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(102, 19);
+            this.label9.TabIndex = 20;
+            this.label9.Text = "PROGRAM: ";
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.BackColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.pictureBox1.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
+            this.pictureBox1.Location = new System.Drawing.Point(574, 84);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(166, 149);
+            this.pictureBox1.TabIndex = 21;
+            this.pictureBox1.TabStop = false;
+            // 
+            // browsebtn
+            // 
+            this.browsebtn.Location = new System.Drawing.Point(611, 248);
+            this.browsebtn.Name = "browsebtn";
+            this.browsebtn.Size = new System.Drawing.Size(92, 23);
+            this.browsebtn.TabIndex = 22;
+            this.browsebtn.Text = "BROWSE";
+            this.browsebtn.UseVisualStyleBackColor = true;
+            this.browsebtn.Click += new System.EventHandler(this.browsebtn_Click);
+            // 
+            // openFileDialog1
+            // 
+            this.openFileDialog1.FileName = "openFileDialog1";
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -232,26 +281,32 @@
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
             this.ClientSize = new System.Drawing.Size(761, 449);
+            this.Controls.Add(this.browsebtn);
+            this.Controls.Add(this.pictureBox1);
+            this.Controls.Add(this.label9);
+            this.Controls.Add(this.programline);
             this.Controls.Add(this.rbfemale);
             this.Controls.Add(this.rbmale);
             this.Controls.Add(this.RegisterClick);
             this.Controls.Add(this.label8);
-            this.Controls.Add(this.cmbyear);
-            this.Controls.Add(this.cmbday);
-            this.Controls.Add(this.cmbmonth);
+            this.Controls.Add(this.yearline);
+            this.Controls.Add(this.dayline);
+            this.Controls.Add(this.monthline);
             this.Controls.Add(this.label7);
             this.Controls.Add(this.label6);
-            this.Controls.Add(this.lnamebox);
-            this.Controls.Add(this.mnamebox);
-            this.Controls.Add(this.fnamebox);
+            this.Controls.Add(this.lnameline);
+            this.Controls.Add(this.mnameline);
+            this.Controls.Add(this.fnameline);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Name = "Form1";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Student Registration Application";
             this.Load += new System.EventHandler(this.cmbmonth_SelectedIndexChanged);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -264,18 +319,23 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.TextBox fnamebox;
-        private System.Windows.Forms.TextBox mnamebox;
-        private System.Windows.Forms.TextBox lnamebox;
+        private System.Windows.Forms.TextBox fnameline;
+        private System.Windows.Forms.TextBox mnameline;
+        private System.Windows.Forms.TextBox lnameline;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label7;
-        private System.Windows.Forms.ComboBox cmbday;
-        private System.Windows.Forms.ComboBox cmbyear;
+        private System.Windows.Forms.ComboBox dayline;
+        private System.Windows.Forms.ComboBox yearline;
         private System.Windows.Forms.Label label8;
         private System.Windows.Forms.Button RegisterClick;
         private System.Windows.Forms.RadioButton rbmale;
         private System.Windows.Forms.RadioButton rbfemale;
-        public System.Windows.Forms.ComboBox cmbmonth;
+        public System.Windows.Forms.ComboBox monthline;
+        private System.Windows.Forms.ComboBox programline;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Button browsebtn;
+        private System.Windows.Forms.OpenFileDialog openFileDialog1;
     }
 }
 
